@@ -12,8 +12,8 @@ This framework automates the flight booking process on MakeMyTrip, demonstrating
 
 ## 📋 Prerequisites
 
-- Java JDK 11 or higher
-- Maven 3.6 or higher
+- Java JDK 25
+- Maven 3.9.11
 - Chrome/Firefox browser installed
 - Git (for version control)
 
@@ -21,10 +21,10 @@ This framework automates the flight booking process on MakeMyTrip, demonstrating
 
 | Technology | Version | Purpose |
 |------------|---------|---------|
-| Java | 11+ | Programming Language |
+| Java | 25 | Programming Language |
 | Selenium | 4.15.0 | Browser Automation |
 | TestNG | 7.8.0 | Testing Framework |
-| Maven | 3.6+ | Build Management |
+| Maven | 3.9.11 | Build Management |
 | WebDriverManager | 5.6.2 | Driver Management |
 
 ## 📁 Project Structure
@@ -60,7 +60,7 @@ travel-automation-framework/
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repository-url>
+git clone "https://github.com/Muskan3909/travel-automation-framework"
 cd travel-automation-framework
 ```
 
@@ -212,9 +212,7 @@ mvn clean test -Dbrowser=chrome
 
 ## 👥 Contributors
 
-- Your Name
-- Company: Infrrd
-- Position: Trainee QA
+- MUSKAN KUSHWAHA
 
 ## 📄 License
 
@@ -223,9 +221,8 @@ This project is created for interview assessment purposes.
 ## 📞 Contact
 
 For questions or issues, please contact:
-- Email: your-email@example.com
-- LinkedIn: your-linkedin-profile
-
+- LinkedIn: [your-linkedin-profile
+](https://www.linkedin.com/in/muskan-kushwaha-4a11551ba/)
 ---
 
 **Note**: This framework demonstrates proficiency in:
