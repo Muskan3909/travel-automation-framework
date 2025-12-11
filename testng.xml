@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Travel Automation Test Suite" parallel="false" thread-count="1">
+    <test name="Flight Booking Tests" preserve-order="true">
+        <classes>
+            <class name="com.infrrd.automation.tests.FlightBookingTest">
+                <methods>
+                    <include name="testFlightSearch"/>
+                    <include name="testNewTabNavigation"/>
+                    <include name="testAdditionalScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
