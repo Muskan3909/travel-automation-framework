@@ -221,7 +221,7 @@ This project is created for interview assessment purposes.
 ## 📞 Contact
 
 For questions or issues, please contact:
-- LinkedIn: [your-linkedin-profile
+- LinkedIn: [Muskan Kuswhaha
 ](https://www.linkedin.com/in/muskan-kushwaha-4a11551ba/)
 ---
 
